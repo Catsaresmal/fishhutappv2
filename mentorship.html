@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fish Hut | Mentorship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="mentorship">
+    <header class="site-header interior">
+      <div>
+        <p class="eyebrow">Fish Hut Mentorship</p>
+        <h1>Find verified mentors near your family.</h1>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="mentorship.html" class="active">Mentorship</a>
+        <a href="events.html">Events</a>
+        <a href="giveaways.html">Giveaway</a>
+        <a href="survey.html">Survey</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </header>
+
+    <main class="interior-main">
+      <section class="three-column">
+        <article class="card">
+          <p class="eyebrow">Parent Matching</p>
+          <h2>Search mentors by age range and a 30-minute travel radius.</h2>
+          <form id="matchForm" class="stack-form">
+            <label class="field">
+              <span>Your location</span>
+              <select id="parentLocation">
+                <option>Bronx, NY</option>
+                <option>White Plains, NY</option>
+                <option>Yonkers, NY</option>
+                <option>New Rochelle, NY</option>
+                <option>Danbury, CT</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Child age range</span>
+              <select id="ageRange">
+                <option value="6-9">Ages 6-9</option>
+                <option value="10-12">Ages 10-12</option>
+                <option value="13-15">Ages 13-15</option>
+                <option value="16-18">Ages 16-18</option>
+              </select>
+            </label>
+            <button class="button primary" type="submit">Show Matched Mentors</button>
+          </form>
+          <p class="small-note">Mentors shown below are already onboarded and verified. The directory is seeded with about 50 mentors right now.</p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Mentor Verification</p>
+          <h2>Legal signature and identity confirmation.</h2>
+          <form id="verificationForm" class="stack-form">
+            <label class="field">
+              <span>Full name</span>
+              <input name="fullName" type="text" placeholder="Mentor legal name" required />
+            </label>
+            <label class="field">
+              <span>Email address</span>
+              <input name="email" type="email" placeholder="mentor@email.com" required />
+            </label>
+            <label class="field">
+              <span>Government ID type</span>
+              <select name="idType" required>
+                <option>Driver's license</option>
+                <option>Passport</option>
+                <option>State ID</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Legal signature</span>
+              <input name="legalSignature" type="text" placeholder="Type full legal name to sign" required />
+            </label>
+            <label class="checkbox-row">
+              <input name="consent" type="checkbox" required />
+              <span>I certify the information above is accurate and authorize Fish Hut to verify my identity.</span>
+            </label>
+            <button class="button secondary" type="submit">Submit Verification Form</button>
+          </form>
+          <div id="verificationResult" class="inline-result" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Secure Contact</p>
+          <h2>Message mentors and schedule a call or Zoom.</h2>
+          <form id="messageForm" class="stack-form">
+            <label class="field">
+              <span>Select mentor</span>
+              <select id="mentorContact" name="mentorId"></select>
+            </label>
+            <label class="field">
+              <span>Preferred intro</span>
+              <select name="contactMethod">
+                <option>Phone call</option>
+                <option>Zoom</option>
+                <option>In-person event meet first</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="Tell the mentor about your child, interests, and availability."></textarea>
+            </label>
+            <button class="button primary" type="submit">Send Intro Request</button>
+          </form>
+          <div id="messageResult" class="inline-result" aria-live="polite"></div>
+        </article>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Verified Mentors</p>
+            <h3>Nicely formatted mentor profiles with location, distance, specialties, and scheduling links.</h3>
+          </div>
+          <a href="login.html" class="button tertiary">Open Login Page</a>
+        </div>
+        <div id="mentorList" class="mentor-list"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

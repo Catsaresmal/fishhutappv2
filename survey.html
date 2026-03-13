@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fish Hut | Survey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="survey">
+    <header class="site-header interior">
+      <div>
+        <p class="eyebrow">Feedback Survey</p>
+        <h1>Share your experience and receive a free Nothing Bundt Cake.</h1>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="events.html">Events</a>
+        <a href="giveaways.html">Giveaway</a>
+        <a href="survey.html" class="active">Survey</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </header>
+
+    <main class="interior-main">
+      <section class="two-column">
+        <article class="card">
+          <p class="eyebrow">Partnership Note</p>
+          <h2>Research and evaluation language</h2>
+          <p>
+            This form has been developed in partnership with Cornell PSIX Lab and analyzing human oncology and
+            behavior.
+          </p>
+          <p>
+            After completing the survey, participants are shown a confirmation note for a free Nothing Bundt Cake.
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">5 Short Answers</p>
+          <h2>Tell us about the experience and impact.</h2>
+          <form id="surveyForm" class="stack-form">
+            <label class="field">
+              <span>1. What was the most meaningful part of your Fish Hut experience?</span>
+              <textarea name="q1" rows="3" required></textarea>
+            </label>
+            <label class="field">
+              <span>2. How did the mentor or event help your child feel more confident?</span>
+              <textarea name="q2" rows="3" required></textarea>
+            </label>
+            <label class="field">
+              <span>3. What outdoor skills or habits did your family gain?</span>
+              <textarea name="q3" rows="3" required></textarea>
+            </label>
+            <label class="field">
+              <span>4. Why is this type of mentorship important to your community?</span>
+              <textarea name="q4" rows="3" required></textarea>
+            </label>
+            <label class="field">
+              <span>5. What should Fish Hut improve or expand next?</span>
+              <textarea name="q5" rows="3" required></textarea>
+            </label>
+            <button class="button primary" type="submit">Submit Survey</button>
+          </form>
+          <div id="surveyResult" class="inline-result" aria-live="polite"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

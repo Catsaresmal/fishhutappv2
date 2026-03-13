@@ -1,0 +1,287 @@
+{
+  "locationOptions": [
+    "Bronx, NY",
+    "White Plains, NY",
+    "Yonkers, NY",
+    "New Rochelle, NY",
+    "Danbury, CT"
+  ],
+  "ageOptions": [
+    "6-9",
+    "10-12",
+    "13-15",
+    "16-18"
+  ],
+  "users": [
+    {
+      "id": "parent-1",
+      "name": "Jordan Parent",
+      "email": "parent@fishhut.org",
+      "password": "fishhut123",
+      "role": "parent"
+    },
+    {
+      "id": "mentor-1",
+      "name": "Marcus Rivera",
+      "email": "mentor@fishhut.org",
+      "password": "fishhut123",
+      "role": "mentor"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "4c1f98bc-d27f-4e93-b182-1fee19097278",
+      "userId": "parent-1",
+      "role": "parent",
+      "createdAt": "2026-03-08T05:03:05.889Z"
+    }
+  ],
+  "mentors": [
+    {
+      "id": "mentor-marcus",
+      "name": "Marcus Rivera",
+      "location": "Bronx, NY",
+      "distanceByLocation": {
+        "Bronx, NY": 18,
+        "White Plains, NY": 29,
+        "Yonkers, NY": 16,
+        "New Rochelle, NY": 24,
+        "Danbury, CT": 42
+      },
+      "ages": [
+        "10-12",
+        "13-15"
+      ],
+      "specialties": [
+        "Shore fishing",
+        "Confidence building",
+        "Weekend coaching"
+      ],
+      "description": "Former youth coach who leads beginner shoreline sessions and helps new anglers learn patience, safety, and tackle basics.",
+      "availability": "Tue/Thu evenings, Saturday mornings",
+      "verified": true
+    },
+    {
+      "id": "mentor-jasmine",
+      "name": "Jasmine Lee",
+      "location": "White Plains, NY",
+      "distanceByLocation": {
+        "Bronx, NY": 27,
+        "White Plains, NY": 12,
+        "Yonkers, NY": 17,
+        "New Rochelle, NY": 22,
+        "Danbury, CT": 31
+      },
+      "ages": [
+        "6-9",
+        "10-12"
+      ],
+      "specialties": [
+        "Family outings",
+        "Nature walks",
+        "First fish experiences"
+      ],
+      "description": "Outdoor educator focused on younger kids and parent participation, with a calm approach to first-time outdoor experiences.",
+      "availability": "Weekday afternoons and Sunday afternoons",
+      "verified": true
+    },
+    {
+      "id": "mentor-devon",
+      "name": "Devon Carter",
+      "location": "Yonkers, NY",
+      "distanceByLocation": {
+        "Bronx, NY": 20,
+        "White Plains, NY": 24,
+        "Yonkers, NY": 10,
+        "New Rochelle, NY": 28,
+        "Danbury, CT": 40
+      },
+      "ages": [
+        "13-15",
+        "16-18"
+      ],
+      "specialties": [
+        "Ice fishing",
+        "Leadership",
+        "Goal setting"
+      ],
+      "description": "Experienced mentor who works well with teens interested in seasonal fishing, responsibility, and long-term outdoor habits.",
+      "availability": "Friday evenings and weekends",
+      "verified": true
+    },
+    {
+      "id": "mentor-priya",
+      "name": "Priya Shah",
+      "location": "New Rochelle, NY",
+      "distanceByLocation": {
+        "Bronx, NY": 25,
+        "White Plains, NY": 21,
+        "Yonkers, NY": 23,
+        "New Rochelle, NY": 15,
+        "Danbury, CT": 36
+      },
+      "ages": [
+        "10-12",
+        "13-15"
+      ],
+      "specialties": [
+        "Girls outdoor groups",
+        "Waterfront safety",
+        "STEM connections"
+      ],
+      "description": "Science-minded mentor blending fishing, ecology, and self-confidence through structured waterfront learning sessions.",
+      "availability": "Wednesday evenings and Saturday afternoons",
+      "verified": true
+    },
+    {
+      "id": "mentor-andre",
+      "name": "Andre Thompson",
+      "location": "Danbury, CT",
+      "distanceByLocation": {
+        "Bronx, NY": 45,
+        "White Plains, NY": 29,
+        "Yonkers, NY": 38,
+        "New Rochelle, NY": 33,
+        "Danbury, CT": 14
+      },
+      "ages": [
+        "6-9",
+        "10-12",
+        "13-15"
+      ],
+      "specialties": [
+        "Lake days",
+        "Adaptive support",
+        "Parent communication"
+      ],
+      "description": "Community mentor known for warm communication with parents and inclusive trips that keep kids engaged and safe.",
+      "availability": "Flexible weekends with advance notice",
+      "verified": true
+    }
+  ],
+  "mentorApplications": [],
+  "messages": [],
+  "fishHuts": [
+    {
+      "id": "hut-1",
+      "name": "Hudson River Fish Hut",
+      "location": "Yonkers Waterfront, NY",
+      "note": "After-school meetups and shoreline casting",
+      "nextEvent": "March 14, 2026 - Sunset shoreline session"
+    },
+    {
+      "id": "hut-2",
+      "name": "Harlem Meer Fish Hut",
+      "location": "Central Park, New York, NY",
+      "note": "Family pond learning and beginner gear support",
+      "nextEvent": "March 19, 2026 - Parent-child casting clinic"
+    },
+    {
+      "id": "hut-3",
+      "name": "White Plains Lake Hub",
+      "location": "Kensico Dam Plaza, Valhalla, NY",
+      "note": "Weekend mentor circles and lake safety lessons",
+      "nextEvent": "March 21, 2026 - Spring mentor mixer"
+    },
+    {
+      "id": "hut-4",
+      "name": "New Rochelle Harbor Hut",
+      "location": "Hudson Park, New Rochelle, NY",
+      "note": "Harbor walks, nature spotting, and shoreline cleanup",
+      "nextEvent": "March 23, 2026 - Harbor stewardship event"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "title": "Spring Pond Discovery Day",
+      "host": "Jasmine Lee",
+      "date": "March 15, 2026",
+      "location": "Kensico Dam Plaza, Valhalla, NY",
+      "ages": "Ages 6-12",
+      "description": "A low-pressure family event with casting practice, knot tying, and a picnic-style mentor welcome."
+    },
+    {
+      "id": "event-2",
+      "title": "Bronx River Mentor Meetup",
+      "host": "Marcus Rivera",
+      "date": "March 18, 2026",
+      "location": "Bronx River Greenway, Bronx, NY",
+      "ages": "Ages 10-15",
+      "description": "Parents meet mentors, kids rotate through stations, and families can request a follow-up pairing."
+    },
+    {
+      "id": "event-3",
+      "title": "Teen Ice Prep Workshop",
+      "host": "Devon Carter",
+      "date": "March 22, 2026",
+      "location": "FDR State Park, Yorktown Heights, NY",
+      "ages": "Ages 13-18",
+      "description": "A leadership-focused workshop on seasonal planning, safety, and responsible outdoor decision-making."
+    },
+    {
+      "id": "event-4",
+      "title": "Harbor Ecology + Fishing Basics",
+      "host": "Priya Shah",
+      "date": "March 26, 2026",
+      "location": "Hudson Park, New Rochelle, NY",
+      "ages": "Ages 10-15",
+      "description": "An outdoor science and mentorship session blending fish habitat learning with beginner angling basics."
+    },
+    {
+      "id": "event-5",
+      "title": "Family Lake Day",
+      "host": "Andre Thompson",
+      "date": "March 29, 2026",
+      "location": "Candlewood Lake, Danbury, CT",
+      "ages": "Ages 6-15",
+      "description": "An inclusive lake outing with gentle instruction, parent orientation, and one-on-one mentor intros."
+    },
+    {
+      "id": "event-6",
+      "title": "Sunday Shoreline Cleanup + Cast",
+      "host": "Fish Hut Team",
+      "date": "April 2, 2026",
+      "location": "Orchard Beach, Bronx, NY",
+      "ages": "All ages",
+      "description": "A service-oriented event where families clean up the shoreline and earn guided casting time afterward."
+    }
+  ],
+  "eventSignups": [],
+  "prizes": [
+    "Nothing Bundt Cake 8-inch cake - Chocolate Chocolate Chip",
+    "Nothing Bundt Cake 8-inch cake - White Chocolate Raspberry",
+    "Nothing Bundt Cake 8-inch cake - Confetti",
+    "Conventional fishing rod combo - youth medium action",
+    "Conventional fishing rod combo - spinning setup",
+    "Conventional fishing rod combo - beginner dock set",
+    "Conventional fishing rod combo - travel rod",
+    "Conventional fishing rod combo - family starter kit",
+    "Ice fishing rod - light jigging combo",
+    "Ice fishing rod - medium action combo",
+    "Ice fishing rod - youth starter combo",
+    "Ice fishing rod - premium compact combo",
+    "Striker ice suit - youth size medium",
+    "Striker ice suit - youth size large",
+    "Striker ice suit - adult size small",
+    "Vexilar sonar unit - FLX-12",
+    "Vexilar sonar unit - FLX-20",
+    "Tackle backpack and lure bundle",
+    "Winter boots and glove pack",
+    "Family lake day gear hamper"
+  ],
+  "giveawayEntries": [],
+  "surveys": [
+    {
+      "id": "ed859267-eb9b-47a1-a6f0-df6b883b2239",
+      "answers": [
+        "Great mentor",
+        "More confidence",
+        "Learned knots",
+        "It builds community",
+        "More lake days"
+      ],
+      "createdAt": "2026-03-08T05:03:02.663Z"
+    }
+  ]
+}

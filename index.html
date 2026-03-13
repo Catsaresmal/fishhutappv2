@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fish Hut | Outdoor Mentorship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="brand-lockup">
+        <span class="brand-mark">FH</span>
+        <div>
+          <p class="eyebrow">Fish Hut Nonprofit</p>
+          <h1>Outdoor confidence, mentorship, and community.</h1>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="events.html">Events</a>
+        <a href="giveaways.html">Giveaway</a>
+        <a href="survey.html">Survey</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy card">
+          <p class="eyebrow">Built for Fish Hut families across New York</p>
+          <h2>Helping kids get outdoors with trusted mentors, family events, and local Fish Hut meetups.</h2>
+          <p>
+            This concept app introduces Fish Hut, highlights the nonprofit's mission, and gives parents a simple way to
+            find verified mentors, register for events, and discover nearby outdoor opportunities.
+          </p>
+          <div class="button-row">
+            <a class="button primary" href="mentorship.html">Find a Mentor</a>
+            <a class="button secondary" href="events.html">View Events</a>
+          </div>
+        </div>
+        <aside class="hero-panel card">
+          <h3>What the app includes</h3>
+          <ul class="feature-list">
+            <li>50 verified mentors seeded across Bronx, Yonkers, White Plains, New Rochelle, and Danbury</li>
+            <li>Mentor onboarding with legal signature and verified badges</li>
+            <li>Parent and mentor login flows</li>
+            <li>Nearby mentor matching within a 30-minute radius</li>
+            <li>Family event signups and Zoom call scheduling</li>
+            <li>Google Maps-ready Fish Hut locations and upcoming happenings</li>
+            <li>Prize giveaways and post-program feedback surveys</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="two-column">
+        <article class="card">
+          <p class="eyebrow">Who We Are</p>
+          <h3>A registered 501(c)(3) nonprofit helping support youth mental health through fishing and the outdoors.</h3>
+          <p>
+            Fish Hut creates welcoming spaces where children and families can build skills, spend meaningful time
+            outside, and connect with mentors who model patience, safety, and encouragement. The nonprofit's public
+            mission centers on helping youth mental health one fish at a time.
+          </p>
+          <p>
+            The experience is shaped like a big-brother, big-sister style support network: trusted adults, intentional
+            activities, and community-based opportunities near lakes, parks, and neighborhood gathering spots.
+          </p>
+        </article>
+        <article class="card">
+          <p class="eyebrow">What We Do</p>
+          <h3>Mentorship, events, family support, and local Fish Hut hubs.</h3>
+          <p>
+            Families can search for mentors by age match and distance, message mentors directly, schedule a call or
+            Zoom introduction, and join upcoming outdoor events. The app also highlights local Fish Hut locations and
+            nearby outings happening soon.
+          </p>
+          <p>
+            The experience builds on Fish Hut's free youth fishing events, volunteer support, and family-friendly
+            community programming, while giving parents one place to manage mentorship and signups.
+          </p>
+        </article>
+      </section>
+
+      <section class="card map-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Fish Huts Near You</p>
+            <h3>Explore pre-filled hubs, lakes, and family-ready outdoor spaces.</h3>
+          </div>
+          <label class="field compact">
+            <span>Your location</span>
+            <input id="locationInput" type="text" value="White Plains, NY" />
+          </label>
+        </div>
+        <div class="map-grid">
+          <div>
+            <div class="map-frame">
+              <iframe
+                id="mapFrame"
+                title="Google map of nearby Fish Hut locations"
+                src="https://maps.google.com/maps?q=White%20Plains%2C%20NY%20lakes%20and%20parks&z=9&output=embed"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <p class="map-note">Google Maps is embedded here and updates when a location is selected.</p>
+          </div>
+          <div class="list-stack" id="fishHutList"></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Events Happening Soon</p>
+            <h3>Family-friendly activities already seeded for New York parks and lakes.</h3>
+          </div>
+          <a class="button tertiary" href="events.html">Open Events Page</a>
+        </div>
+        <div class="event-grid" id="homeEventList"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Prototype for Fish Hut with a darker, professional product-style interface and expanded mentor network.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

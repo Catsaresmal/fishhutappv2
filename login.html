@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fish Hut | Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="login">
+    <header class="site-header interior">
+      <div>
+        <p class="eyebrow">Account Access</p>
+        <h1>Separate login flows for parents and mentors.</h1>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="events.html">Events</a>
+        <a href="giveaways.html">Giveaway</a>
+        <a href="survey.html">Survey</a>
+        <a href="login.html" class="active">Login</a>
+      </nav>
+    </header>
+
+    <main class="interior-main">
+      <section class="two-column">
+        <article class="card">
+          <p class="eyebrow">Parent / Mentee Login</p>
+          <h2>Manage matching, event signups, and mentor messages.</h2>
+          <form id="parentLoginForm" class="stack-form">
+            <label class="field">
+              <span>Email</span>
+              <input name="email" type="email" placeholder="parent@email.com" required />
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input name="password" type="password" placeholder="Password" required />
+            </label>
+            <button class="button primary" type="submit">Login as Parent</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Mentor Login</p>
+          <h2>Review verification, post events, and manage availability.</h2>
+          <form id="mentorLoginForm" class="stack-form">
+            <label class="field">
+              <span>Email</span>
+              <input name="email" type="email" placeholder="mentor@email.com" required />
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input name="password" type="password" placeholder="Password" required />
+            </label>
+            <button class="button secondary" type="submit">Login as Mentor</button>
+          </form>
+        </article>
+      </section>
+
+      <section class="card">
+        <p class="eyebrow">Demo Credentials</p>
+        <h3>This version includes a simple backend-backed login flow.</h3>
+        <p>
+          Parent demo: <strong>parent@fishhut.org</strong> / <strong>fishhut123</strong><br />
+          Mentor demo: <strong>mentor@fishhut.org</strong> / <strong>fishhut123</strong>
+        </p>
+        <div id="loginResult" class="inline-result" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

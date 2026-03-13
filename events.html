@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fish Hut | Events</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="events">
+    <header class="site-header interior">
+      <div>
+        <p class="eyebrow">Mentor-Led Programming</p>
+        <h1>Community events parents and kids can join together.</h1>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="events.html" class="active">Events</a>
+        <a href="giveaways.html">Giveaway</a>
+        <a href="survey.html">Survey</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </header>
+
+    <main class="interior-main">
+      <section class="two-column">
+        <article class="card">
+          <p class="eyebrow">Create Event</p>
+          <h2>Mentors can post family events.</h2>
+          <form id="eventCreateForm" class="stack-form">
+            <label class="field">
+              <span>Event title</span>
+              <input name="title" type="text" placeholder="After-school shoreline meetup" required />
+            </label>
+            <label class="field">
+              <span>Location</span>
+              <input name="location" type="text" placeholder="Central Park Harlem Meer" required />
+            </label>
+            <label class="field">
+              <span>Date and time</span>
+              <input name="dateTime" type="datetime-local" required />
+            </label>
+            <label class="field">
+              <span>Description</span>
+              <textarea name="description" rows="5" placeholder="Explain the activity, safety notes, and who it is for."></textarea>
+            </label>
+            <button class="button primary" type="submit">Publish Event</button>
+          </form>
+          <div id="eventCreateResult" class="inline-result" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">How It Works</p>
+          <h2>Designed like a big-brother, big-sister experience.</h2>
+          <ul class="feature-list">
+            <li>Mentors create trusted, structured outings</li>
+            <li>Parents reserve spots for children and family members</li>
+            <li>Each listing shows host mentor, age fit, and gear notes</li>
+            <li>Families can request an intro call or Zoom before attending</li>
+            <li>Upcoming events are also surfaced on the Fish Huts map</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Upcoming Events</p>
+            <h3>Pre-filled activities around New York lakes, parks, and shoreline spots.</h3>
+          </div>
+          <span class="pill">Parents and kids can sign up below</span>
+        </div>
+        <div class="event-grid" id="eventPageList"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fish Hut | Giveaway</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="giveaways">
+    <header class="site-header interior">
+      <div>
+        <p class="eyebrow">Outdoor Giveaway</p>
+        <h1>Enter prizes by sharing outdoor adventures.</h1>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="events.html">Events</a>
+        <a href="giveaways.html" class="active">Giveaway</a>
+        <a href="survey.html">Survey</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </header>
+
+    <main class="interior-main">
+      <section class="two-column">
+        <article class="card">
+          <p class="eyebrow">How To Enter</p>
+          <h2>One photo gets one entry. A fish catch photo gets double entries.</h2>
+          <form id="giveawayForm" class="stack-form">
+            <label class="field">
+              <span>Participant name</span>
+              <input name="participantName" type="text" placeholder="Kid or family name" required />
+            </label>
+            <label class="field">
+              <span>Photo story</span>
+              <textarea name="story" rows="4" placeholder="Tell us where you went outdoors and what you enjoyed."></textarea>
+            </label>
+            <label class="field">
+              <span>Upload image</span>
+              <input id="giveawayImage" type="file" accept="image/*" />
+            </label>
+            <label class="checkbox-row">
+              <input id="fishCatchBonus" name="fishCatchBonus" type="checkbox" />
+              <span>This photo includes a fish catch for 2x entries.</span>
+            </label>
+            <button class="button primary" type="submit">Submit Giveaway Entry</button>
+          </form>
+          <div id="giveawayResult" class="inline-result" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Prize Pool</p>
+          <h2>20 active prizes for current participants.</h2>
+          <div id="prizeList" class="prize-list"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

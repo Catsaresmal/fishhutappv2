@@ -1,0 +1,16 @@
+{
+  "name": "fish-hut-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render-ready Fish Hut nonprofit web app prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
